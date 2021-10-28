@@ -1,4 +1,12 @@
 # Ethonian Collection
 
-This is a specific orientation of Dice such that they fall in line with the problem specifications, developed by one Ethan Shoemaker. He did not have 27 die, but based off of the following images of dice, oriented by Ethan, I was able to make the collection that he was trying to make in this program.
+This is a specific orientation of Dice such that they fall in line with the problem specifications, developed by one Ethan Shoemaker. He did not have 27 die, but based on the following images of dice, oriented by Ethan, I was able to make the collection that he was trying to make in this program.
 
+
+![](https://github.com/thetravisweber/POTW_dice/blob/ethonian-3x3x3/Original%20Ethonian/IMG_7338.jpg?raw=true)
+
+<style type="text/css">
+    img {
+        width: 250px;
+    }
+</style>
