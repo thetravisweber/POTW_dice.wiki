@@ -1,6 +1,8 @@
 # Ethonian Collection
 
-This is a specific orientation of Dice such that they fall in line with the problem specifications, developed by one Ethan Shoemaker. He did not have 27 die, but based on the following images of dice, oriented by Ethan, I was able to make the collection that he was trying to make in this program.
+This is a specific orientation of Dice such that they fall in line with the problem specifications, developed primarily by one Ethan Shoemaker. In the EthonianCollection Java Class, the exact orientation of each die in the 3x3x3 configuration is specified.
+
+Here is a description of each face.
 
 | face  | 1     | 2     | 3     | 4     | 5     | 6     | total |
 | :---: | ----- | ----- | ----- | ----- | ----- | ----- | :---: |
